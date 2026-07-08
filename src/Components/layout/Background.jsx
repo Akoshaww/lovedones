@@ -1,10 +1,10 @@
 export default function Background({ children }){ // Added children prop
     return(
         // Added 'relative' and 'min-h-screen' to ensure the container wraps the content
-        <div className="relative min-h-screen w-full bg-gray-900 overflow-hidden px-5">
+        <div className="relative min-h-screen w-full py-6 bg-gray-900 overflow-hidden px-5">
             
             {/* The Background Layers (set to absolute and -z-10) */}
-            <div className="absolute inset-0 -z-10">
+            <div className="absolute inset-0 -z-10 ">
                 <div className="absolute inset-0 bg-linear-to-br from-black via-gray-900 to-black" />
                 <div className="absolute -inset-[10%] opacity-50">
                     <div className="absolute top-1/3 left-1/3 w-[40%] aspect-square rounded-full bg-linear-to-r from-cyan-500 to-blue-500 blur-3xl" />
